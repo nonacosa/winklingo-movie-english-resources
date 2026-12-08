@@ -1,6 +1,6 @@
 # WinkLingo Movie English Resources — Free Cinema Anki Decks, ESL Worksheets & Corpus Sample
 
-Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1.8M+` searchable film clips · `3,354` ~4-minute interactive scene chapters · `18,957` movie monologues · `484,000+` YouTube clips).
+Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1.81M+` searchable film dialogue clips · `3,443` interactive scene chapters · `26,031` movie monologues · `333M+` YouTube spoken lines across `777,000+` videos and `3,564` channels · 5 languages · Free Browser Extension `V7.2.0`).
 
 | Phrase Clips & Context Lookup (`/en/clip`) | Interactive 4-Min Chapters (`/ja/insight`) |
 | --- | --- |
@@ -73,8 +73,18 @@ print(len(rows), rows[0]["phrase"], "->", rows[0]["winklingo_url"])
 
 - **Gumroad All-in-One Free Pack (`$0+`)**: [WinkLingo Movie English Starter Pack (5 Printable PDFs + 3 Roadmap CSVs)](https://nonacosa.gumroad.com/l/winklingo-movie-english)
 - **Movie Quote Finder** (EN / 中文 / 繁中 / 日本語 / Español): [winklingo.com/en/movie-quote-finder](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo)
-- **Interactive 4-Min Film Chapters (`3,354` scenes)**: [winklingo.com/en/insight](https://winklingo.com/en/insight?utm_source=github&utm_medium=repo) · [日本語版 (`ja/insight`)](https://winklingo.com/ja/insight?utm_source=github&utm_medium=repo)
-- **Movie Monologues Library (`18,957` monologues)**: [winklingo.com/en/insight/monologues](https://winklingo.com/en/insight/monologues?utm_source=github&utm_medium=repo) · [日本語独白版 (`ja/insight/monologues`)](https://winklingo.com/ja/insight/monologues?utm_source=github&utm_medium=repo)
+- **Interactive 4-Min Film Chapters (`3,443` scenes)**: [winklingo.com/en/insight](https://winklingo.com/en/insight?utm_source=github&utm_medium=repo) · [日本語版 (`ja/insight`)](https://winklingo.com/ja/insight?utm_source=github&utm_medium=repo)
+- **Movie Monologues Library (`26,031` monologues)**: [winklingo.com/en/insight/monologues](https://winklingo.com/en/insight/monologues?utm_source=github&utm_medium=repo) · [日本語独白版 (`ja/insight/monologues`)](https://winklingo.com/ja/insight/monologues?utm_source=github&utm_medium=repo)
+
+---
+
+## 6. Free Browser Extension V7.2.0 & 26,000+ Film Monologues Study Workflow
+
+For learners reading English articles or watching native YouTube channels outside the archive, the free [**WinkLingo Browser Extension V7.2.0**](https://winklingo.com/en/ext?utm_source=github&utm_medium=repo) (Chrome, Edge, and Firefox) brings authoritative popup dictionary lookups and bilingual YouTube subtitles to every user at `$0.00`:
+
+1. **Instant Authoritative Web Dictionary (Chrome / Edge / Firefox)**: Double-click or highlight any unfamiliar word or idiom on English news, blogs, or documentation to inspect definitions, IPA pronunciation, and real attested movie/YouTube video clips in context.
+2. **YouTube Bilingual Subtitles & Channel Immersion**: Practice directly on [**3,564 Curated YouTube Channels**](https://winklingo.com/en/youtube/channels?utm_source=github&utm_medium=repo) spanning `333M+` spoken lines across 15 categories with synced transcripts and A-B line looping.
+3. **26,031 Continuous Film Monologues & Shadowing**: Pair the extension with the [**Movie Monologues Library**](https://winklingo.com/en/insight/monologues?utm_source=github&utm_medium=repo) and [**WinkLingo Chinese/Multilingual Portal**](https://winklingo.com/zh?utm_source=github&utm_medium=repo) (`EN / 简体中文 / 繁體中文 / 日本語 / Español`). Latest feature updates are documented in the [**Product Changelog**](https://winklingo.com/en/changelog?utm_source=github&utm_medium=repo).
 
 ## License
 
