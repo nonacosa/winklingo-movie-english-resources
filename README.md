@@ -1,6 +1,6 @@
-# WinkLingo Movie English Resources — Free Cinema Anki Decks, ESL Worksheets & Corpus Sample
+# WinkLingo Movie English Resources - Free Cinema Anki Decks, ESL Worksheets & Corpus Sample
 
-Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1.81M+` searchable film dialogue clips · `3,443` interactive scene chapters · `26,031` movie monologues · `333M+` YouTube spoken lines across `777,000+` videos and `3,564` channels · 5 languages · Free Browser Extension `V7.2.0`).
+Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1.81M+` searchable film dialogue clips · `3,443` interactive scene chapters · `26,031` movie monologues · `333M+` YouTube spoken lines across `777,014` videos and `3,564` channels · 5 languages · Free Browser Extension `V7.2.0`).
 
 | Phrase Clips & Context Lookup (`/en/clip`) | Interactive 4-Min Chapters (`/ja/insight`) |
 | --- | --- |
@@ -15,10 +15,10 @@ All five shared decks include `-16 LUFS` loudness-normalized MP3 film dialogue, 
 | Deck | Audience | Cards | Embedded Media | AnkiWeb Shared Deck | Direct `.apkg` Download |
 | --- | --- | --- | --- | --- | --- |
 | **Top 100 Spoken Movie Idioms with Real Audio & Stills** | EN (All Learners) | `100` | `100` audio + `100` stills (`3.43 MB`, `80` movies) | [`ankiweb.net/shared/info/302928483`](https://ankiweb.net/shared/info/302928483) | [Release `v1.0.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.0.0/WinkLingo-Top-100-Movie-Idioms-Cinema-v2.apkg) |
-| **Top 50 Movie Monologues for Shadowing (Audio + Scripts)** | EN (`A2–C1`) | `50` | `50` continuous actor clips (avg `24.5s`) + `50` stills (`7.63 MB`, `50` movies) | [`ankiweb.net/shared/info/249091672`](https://ankiweb.net/shared/info/249091672) | [Release `v1.0.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.0.0/WinkLingo-Top-50-Movie-Monologues-Shadowing.apkg) |
+| **Top 50 Movie Monologues for Shadowing (Audio + Scripts)** | EN (`A2-C1`) | `50` | `50` continuous actor clips (avg `24.5s`) + `50` stills (`7.63 MB`, `50` movies) | [`ankiweb.net/shared/info/249091672`](https://ankiweb.net/shared/info/249091672) | [Release `v1.0.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.0.0/WinkLingo-Top-50-Movie-Monologues-Shadowing.apkg) |
 | **60 Movie Idioms for Workplace English (ZH/EN Audio)** | 繁簡中文 · 職場 | `60` | `60` audio + `60` stills (`2.15 MB`, `54` movies) | [`ankiweb.net/shared/info/343829283`](https://ankiweb.net/shared/info/343829283) | [Release `v1.0.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.0.0/WinkLingo-60-Workplace-Spoken-Movie-Idioms-ZH.apkg) |
 | **Top 100 映画で覚える生きた英語フレーズ【音声・画像付き】** | 日本語 (JP) | `100` | `100` audio + `100` stills (`3.25 MB`, `65` movies) | [`ankiweb.net/shared/info/324661077`](https://ankiweb.net/shared/info/324661077) | [Release `v1.1.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.1.0/WinkLingo-Top-100-Movie-Idioms-Cinema-JA.apkg) |
-| **Top 50 映画の名演説・独白シャドーイング【音声・和訳・画像付き】** | 日本語 (JP · 独白) | `50` | `50` continuous clips (`20–66s`) + `50` stills (`9.47 MB`, `50` movies) | [`ankiweb.net/shared/info/177658730`](https://ankiweb.net/shared/info/177658730) | [Release `v1.1.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.1.0/WinkLingo-Top-50-Movie-Monologues-Shadowing-JA.apkg) |
+| **Top 50 映画の名演説・独白シャドーイング【音声・和訳・画像付き】** | 日本語 (JP · 独白) | `50` | `50` continuous clips (`20-66s`) + `50` stills (`9.47 MB`, `50` movies) | [`ankiweb.net/shared/info/177658730`](https://ankiweb.net/shared/info/177658730) | [Release `v1.1.0` `.apkg`](https://github.com/nonacosa/winklingo-movie-english-resources/releases/download/v1.1.0/WinkLingo-Top-50-Movie-Monologues-Shadowing-JA.apkg) |
 
 ### Inspect Any `.apkg` Locally Before Importing (Zero Dependencies)
 
@@ -32,21 +32,21 @@ python3 scripts/inspect_apkg.py path/to/WinkLingo-Top-100-Movie-Idioms-Cinema-JA
 
 ## 2. Printable ESL Classroom Worksheets (A4 · 2 Pages Each · PG / Classroom-Safe)
 
-Designed for ESL teachers and self-study clubs (`CEFR B1–B2`). Every PDF includes a real film still, warm-up expressions, listening cloze activity from real dialogue, connected-speech blending notes, learner trap warnings, pair role-play prompts, Teacher Answer Key, and a **QR code** linking straight to the free interactive 4-minute film chapter (no student login required):
+Designed for ESL teachers and self-study clubs (`CEFR B1-B2`). Every PDF includes a real film still, warm-up expressions, listening cloze activity from real dialogue, connected-speech blending notes, learner trap warnings, pair role-play prompts, Teacher Answer Key, and a **QR code** linking straight to the free interactive 4-minute film chapter (no student login required):
 
 | Movie Scene Lesson | Level | Theme | PDF File | Free Interactive Chapter |
 | --- | --- | --- | --- | --- |
-| *Barbie* (2023) — *Barbie Rewrites the Doll Story* | `B2` | Culture & Narrative Satire | [`esl-worksheets/WinkLingo-ESL-Worksheet-01-Barbie-2023-B2-Storytelling.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-01-Barbie-2023-B2-Storytelling.pdf) | [Play Free Scene](https://winklingo.com/en/insight/barbie-2023/from-dolls-to-women?utm_source=github&utm_medium=repo) |
-| *Interstellar* (2014) — *Cooper Stumbles Into Secret NASA* | `B2` | Critical Thinking & Persuasion | [`esl-worksheets/WinkLingo-ESL-Worksheet-02-Interstellar-2014-B2-Persuasion.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-02-Interstellar-2014-B2-Persuasion.pdf) | [Play Free Scene](https://winklingo.com/en/insight/interstellar-2014/the-hidden-mission?utm_source=github&utm_medium=repo) |
-| *The Social Network* (2010) — *Winklevoss Twins Pitch Their Site* | `B2` | Startup Pitch & Workplace | [`esl-worksheets/WinkLingo-ESL-Worksheet-03-Social-Network-2010-B2-Pitch.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-03-Social-Network-2010-B2-Pitch.pdf) | [Play Free Scene](https://winklingo.com/en/insight/the-social-network-2010/harvard-connection-pitch?utm_source=github&utm_medium=repo) |
-| *Before Sunrise* (1995) — *Strangers Trade Stories on a Train* | `B1` | Natural Small Talk & Travel | [`esl-worksheets/WinkLingo-ESL-Worksheet-04-Before-Sunrise-1995-B1-SmallTalk.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-04-Before-Sunrise-1995-B1-SmallTalk.pdf) | [Play Free Scene](https://winklingo.com/en/insight/before-sunrise-1995/train-meet?utm_source=github&utm_medium=repo) |
-| *Uncle Frank* (2020) — *Bruce and Beth Meet at College* | `B1` | Campus & Polite Requests | [`esl-worksheets/WinkLingo-ESL-Worksheet-05-Uncle-Frank-2020-B1-PoliteRequests.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-05-Uncle-Frank-2020-B1-PoliteRequests.pdf) | [Play Free Scene](https://winklingo.com/en/insight/uncle-frank-2020/campus-table-small-talk?utm_source=github&utm_medium=repo) |
+| *Barbie* (2023) - *Barbie Rewrites the Doll Story* | `B2` | Culture & Narrative Satire | [`esl-worksheets/WinkLingo-ESL-Worksheet-01-Barbie-2023-B2-Storytelling.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-01-Barbie-2023-B2-Storytelling.pdf) | [Play Free Scene](https://winklingo.com/en/insight/barbie-2023/from-dolls-to-women?utm_source=github&utm_medium=repo) |
+| *Interstellar* (2014) - *Cooper Stumbles Into Secret NASA* | `B2` | Critical Thinking & Persuasion | [`esl-worksheets/WinkLingo-ESL-Worksheet-02-Interstellar-2014-B2-Persuasion.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-02-Interstellar-2014-B2-Persuasion.pdf) | [Play Free Scene](https://winklingo.com/en/insight/interstellar-2014/the-hidden-mission?utm_source=github&utm_medium=repo) |
+| *The Social Network* (2010) - *Winklevoss Twins Pitch Their Site* | `B2` | Startup Pitch & Workplace | [`esl-worksheets/WinkLingo-ESL-Worksheet-03-Social-Network-2010-B2-Pitch.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-03-Social-Network-2010-B2-Pitch.pdf) | [Play Free Scene](https://winklingo.com/en/insight/the-social-network-2010/harvard-connection-pitch?utm_source=github&utm_medium=repo) |
+| *Before Sunrise* (1995) - *Strangers Trade Stories on a Train* | `B1` | Natural Small Talk & Travel | [`esl-worksheets/WinkLingo-ESL-Worksheet-04-Before-Sunrise-1995-B1-SmallTalk.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-04-Before-Sunrise-1995-B1-SmallTalk.pdf) | [Play Free Scene](https://winklingo.com/en/insight/before-sunrise-1995/train-meet?utm_source=github&utm_medium=repo) |
+| *Uncle Frank* (2020) - *Bruce and Beth Meet at College* | `B1` | Campus & Polite Requests | [`esl-worksheets/WinkLingo-ESL-Worksheet-05-Uncle-Frank-2020-B1-PoliteRequests.pdf`](./esl-worksheets/WinkLingo-ESL-Worksheet-05-Uncle-Frank-2020-B1-PoliteRequests.pdf) | [Play Free Scene](https://winklingo.com/en/insight/uncle-frank-2020/campus-table-small-talk?utm_source=github&utm_medium=repo) |
 
 ---
 
 ## 3. 100-Movie 4-Minute Study Roadmaps (Notion / Sheets CSV)
 
-Ready-to-import CSV study trackers covering **100 clean ~4-minute interactive chapters across 52 movies** (`A2–C1`), with CEFR levels, duration, scene setting, learning themes, and direct chapter links:
+Ready-to-import CSV study trackers covering **100 clean ~4-minute interactive chapters across 52 movies** (`A2-C1`), with CEFR levels, duration, scene setting, learning themes, and direct chapter links:
 
 - **English**: [`roadmaps/WinkLingo-100-Movie-Chapters-Roadmap-EN.csv`](./roadmaps/WinkLingo-100-Movie-Chapters-Roadmap-EN.csv) · [Open Duplicate-Ready Notion Template](https://zhuangwenda.notion.site/41dd5f9e8b1d80209ab1e6b44e93e432?v=4b5b3f3c52e44bf4bcca1d87f5a75f53)
 - **繁體中文 (TW)**: [`roadmaps/WinkLingo-100-Movie-Chapters-Roadmap-ZHTW.csv`](./roadmaps/WinkLingo-100-Movie-Chapters-Roadmap-ZHTW.csv) · [開啟繁體 Notion 複用模板](https://zhuangwenda.notion.site/41dd5f9e8b1d8055adcffe3a88bcea04?v=995a5820d3d0428daa665c48d3596a8d)
