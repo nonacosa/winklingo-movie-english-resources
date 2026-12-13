@@ -1,10 +1,10 @@
 # WinkLingo Movie English Resources - Free Cinema Anki Decks, ESL Worksheets & Corpus Sample
 
-Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1.81M+` searchable film dialogue clips · `3,443` interactive scene chapters · `26,031` movie monologues · `333M+` YouTube spoken lines across `777,014` videos and `3,564` channels · 5 languages · Free Browser Extension `V7.2.0`).
+Open-access English immersion packs built from real films by [**WinkLingo**](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo) (`1,819,649` searchable film dialogue clips · `3,443` interactive scene chapters · `26,031` movie monologues · `333,730,296` YouTube spoken lines across `777,004` videos and `3,564` channels · 5 languages · Free Browser Extension `V7.2.0`).
 
-| Phrase Clips & Context Lookup (`/en/clip`) | Interactive 4-Min Chapters (`/ja/insight`) |
-| --- | --- |
-| ![WinkLingo phrase clip player](./assets/en-clip-preview.jpg) | ![WinkLingo 4-minute interactive scene chapter](./assets/ja-chapter-preview.jpg) |
+| Phrase Clips & Context Lookup (`/en?q=figure+it+out`) | Shadowing Studio & 4-Country Accents (`/ja/shadowing`) | Interactive 4-Min Chapters (`/ja/insight`) |
+| --- | --- | --- |
+| ![WinkLingo phrase clip search player](./assets/en-search-figure-it-out.jpg) | ![WinkLingo TOEIC and movie shadowing studio](./assets/ja-shadowing-preview.jpg) | ![WinkLingo 4-minute interactive scene chapter](./assets/ja-chapter-preview.jpg) |
 
 ---
 
@@ -83,8 +83,9 @@ print(len(rows), rows[0]["phrase"], "->", rows[0]["winklingo_url"])
 For learners reading English articles or watching native YouTube channels outside the archive, the free [**WinkLingo Browser Extension V7.2.0**](https://winklingo.com/en/ext?utm_source=github&utm_medium=repo) (Chrome, Edge, and Firefox) brings authoritative popup dictionary lookups and bilingual YouTube subtitles to every user at `$0.00`:
 
 1. **Instant Authoritative Web Dictionary (Chrome / Edge / Firefox)**: Double-click or highlight any unfamiliar word or idiom on English news, blogs, or documentation to inspect definitions, IPA pronunciation, and real attested movie/YouTube video clips in context.
-2. **YouTube Bilingual Subtitles & Channel Immersion**: Practice directly on [**3,564 Curated YouTube Channels**](https://winklingo.com/en/youtube/channels?utm_source=github&utm_medium=repo) spanning `333M+` spoken lines across 15 categories with synced transcripts and A-B line looping.
-3. **26,031 Continuous Film Monologues & Shadowing**: Pair the extension with the [**Movie Monologues Library**](https://winklingo.com/en/insight/monologues?utm_source=github&utm_medium=repo) and [**WinkLingo Chinese/Multilingual Portal**](https://winklingo.com/zh?utm_source=github&utm_medium=repo) (`EN / 简体中文 / 繁體中文 / 日本語 / Español`). Latest feature updates are documented in the [**Product Changelog**](https://winklingo.com/en/changelog?utm_source=github&utm_medium=repo).
+2. **YouTube Bilingual Subtitles & Channel Immersion**: Practice directly on [**3,564 Curated YouTube Channels**](https://winklingo.com/en/youtube/channels?utm_source=github&utm_medium=repo) spanning `333,730,296` spoken lines across `777,004` videos and 15 categories with synced transcripts and A-B line looping.
+3. **Interactive Shadowing Studio (US / UK / AU / CA Accents)**: Train real-time connected speech and WPM pacing free on [**Shadowing Studio (EN)**](https://winklingo.com/en/shadowing?utm_source=github&utm_medium=repo) · [**シャドーイング (JA)**](https://winklingo.com/ja/shadowing?utm_source=github&utm_medium=repo) · [**跟讀練習 (繁體)**](https://winklingo.com/zh-TW/shadowing?utm_source=github&utm_medium=repo).
+4. **26,031 Continuous Film Monologues & Multilingual Guides**: Pair the extension with the [**Movie Monologues Library**](https://winklingo.com/en/insight/monologues?utm_source=github&utm_medium=repo), [**IELTS TED/BBC Collocations Guide**](https://winklingo.com/zh/guides/ielts-speaking-ted-collocations?utm_source=github&utm_medium=repo), [**VoiceTube Comparison (繁體)**](https://winklingo.com/zh-TW/compare/voicetube?utm_source=github&utm_medium=repo), and [**WinkLingo Multilingual Portal**](https://winklingo.com/zh?utm_source=github&utm_medium=repo) (`EN / 简体中文 / 繁體中文 / 日本語 / Español`). Latest feature updates are documented in the [**Product Changelog**](https://winklingo.com/en/changelog?utm_source=github&utm_medium=repo).
 
 ## License
 
