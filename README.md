@@ -69,7 +69,16 @@ print(len(rows), rows[0]["phrase"], "->", rows[0]["winklingo_url"])
 
 ---
 
-## 5. Free Bundles & Companion Web Tools
+## 5. Open Research: 1,574-Movie Speaking Speed Study (WPM) & CEFR Benchmarks
+
+First-party corpus research measuring `1,895,576` time-aligned spoken lines across `1,574` English feature films:
+- **Key Findings**: Median active film dialogue runs at **`194 WPM`** (`1.94x` vs `100 WPM` textbook audio; `P90` bursts hit `271 WPM`), even though the top `3,000` words cover **`92.0%`** of lines. **`0 / 1,574`** mainstream films classify at CEFR `A1`/`A2` (`74.8%` cluster at `B2`), rom-coms (`198 WPM`) outpace animation (`180 WPM`), and active dialogue sped up `+32 WPM` since the 1970s (`167 -> 199 WPM`).
+- **4-Language Study Reports**: [English Study](https://winklingo.com/en/data/movie-speaking-speed-study?utm_source=github&utm_medium=repo) · [日本語実測レポート](https://winklingo.com/ja/data/movie-speaking-speed-study?utm_source=github&utm_medium=repo) · [繁體中文實測研究](https://winklingo.com/zh-TW/data/movie-speaking-speed-study?utm_source=github&utm_medium=repo) · [简体中文研究报告](https://winklingo.com/zh/data/movie-speaking-speed-study?utm_source=github&utm_medium=repo)
+- **CEFR A1-C2 WPM Listening Benchmarks**: [EN Levels (`90-200+ WPM`)](https://winklingo.com/en/levels?utm_source=github&utm_medium=repo) · [日本語 TOEIC・英検基準](https://winklingo.com/ja/levels?utm_source=github&utm_medium=repo) · [繁體多益・全民英檢對照](https://winklingo.com/zh-TW/levels?utm_source=github&utm_medium=repo)
+
+---
+
+## 6. Free Bundles & Companion Web Tools
 
 - **Gumroad All-in-One Free Pack (`$0+`)**: [WinkLingo Movie English Starter Pack (5 Printable PDFs + 3 Roadmap CSVs)](https://nonacosa.gumroad.com/l/winklingo-movie-english)
 - **Movie Quote Finder** (EN / 中文 / 繁中 / 日本語 / Español): [winklingo.com/en/movie-quote-finder](https://winklingo.com/en/movie-quote-finder?utm_source=github&utm_medium=repo)
@@ -78,7 +87,7 @@ print(len(rows), rows[0]["phrase"], "->", rows[0]["winklingo_url"])
 
 ---
 
-## 6. Free Browser Extension V7.2.0 & 26,000+ Film Monologues Study Workflow
+## 7. Free Browser Extension V7.2.0 & 26,000+ Film Monologues Study Workflow
 
 For learners reading English articles or watching native YouTube channels outside the archive, the free [**WinkLingo Browser Extension V7.2.0**](https://winklingo.com/en/ext?utm_source=github&utm_medium=repo) (Chrome, Edge, and Firefox) brings authoritative popup dictionary lookups and bilingual YouTube subtitles to every user at `$0.00`:
 
